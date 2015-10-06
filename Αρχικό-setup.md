@@ -2,6 +2,7 @@
 Το πρώτο που κάνουμε είναι να ελέγξουμε ότι έχουμε ενημερωμένο το σύστημά μας και εκτελούμε τις ακόλουθες εντολές:
 
 sudo apt-get update
+
 sudo apt-get upgrade
 
 Στην συνέχεια κάνουμε εγκατάσταση των απαιτούμενων πακέτων στήριξης:
@@ -11,8 +12,11 @@ sudo apt-get install python-dev python-smbus python-setuptools python-requests p
 Ενεργοποιούμε το πακέτο I2C στο Raspbeery (για το αισθητήρα BMP085):
 
 sudo echo "i2c-dev" >> /etc/modules
+
 sudo echo "# Enable I2C (http://www.raspberrypi.org/forums/viewtopic.php?f=28&t=97314)" >> /boot/config.txt
+
 sudo echo "dtparam=i2c1=on" >> /boot/config.txt
+
 sudo echo "" >> /boot/config.txt
 
 Αν δεν πραγματοποιήσατε το apt-get upgrade νωρίτερα, και τρέχετε Raspbian από το 2014 ή νεότερο, τότε θα πρέπει να κάνετε αυτό:
@@ -22,6 +26,7 @@ sudo sed -i 's/#i2c-bcm2708/i2c-bcm2708/g' /etc/modprobe.d/raspi-blacklist.conf
 Στην συνέχεια κάνουμε επανεκκίνησει και ελέγχουμε αν αναγνωρίζεται από το hardware:
 
 udo reboot
+
 sudo i2cdetect -y 1
 
 Αν πάρουμε μια εικόνα όπως παρακάτω τότε η εγκατάσταση πέτυχε:
