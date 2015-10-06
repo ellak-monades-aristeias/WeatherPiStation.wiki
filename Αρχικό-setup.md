@@ -60,6 +60,7 @@ cgps -s
 Κατεβάζουμε το AirPi software:
 
 cd ~
+
 git clone https://github.com/haydnw/airpi AirPi
 
 sudo echo "export PATH=$PATH:/home/pi/AirPi" >> /home/pi/.profile
