@@ -46,14 +46,17 @@ sudo i2cdetect -y 1
 
 [Προαιρετικό] Ενεργοποίηση GPS, ελέγχουμε αν λειτουργεί:
 
-    sudo apt-get install gpsd gpsd-clients python-gps
+sudo apt-get install gpsd gpsd-clients python-gps
+
 sudo gpsd /dev/ttyAMA0 -F /var/run/gpsd.sock
+
 cgps -s
 
 Κατεβάζουμε το AirPi software:
 
 cd ~
 git clone https://github.com/haydnw/airpi AirPi
+
 sudo echo "export PATH=$PATH:/home/pi/AirPi" >> /home/pi/.profile
 
 Τέλος επανεκκίνησει.
