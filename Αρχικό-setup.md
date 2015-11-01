@@ -85,3 +85,19 @@ curl -s https://raw.githubusercontent.com/haydnw/AirPi/development2/install.sh |
 curl -s https://raw.githubusercontent.com/haydnw/AirPi/development2/install.sh | more
 
 Σε περίπτωση προβλήματος στην εγκατάσταση ακολουθήστε τα βήματα που περιγράφονται στο χειροκίνητο τρόπο.
+
+##Για να στείλουμε τα δεδομένα στο server μας
+
+Για να στείλουμε τα δεδομένα στο server μας πρέπει να ενεργοποιήσουμε το script του pi-client να τρέχει από την εκκίνηση του pi μας. Τρέχουμε τις παρακάτω εντολές (όπου weatherpistation ο κατάλογος που είναι το αρχικό directory από το github page του projet):
+
+> cd ~/weatherpistation/pi-client
+
+Αλλάζουμε την μεταβλητή urlstr στην γραμμή 7 του script client.py με το όνομα του server των δεδομένων μας και στη συνέχεια αποθηκεύουμε τις αλλαγές στο αρχείο. Στη συνέχεια κάνουμε:
+
+> sudo crontab -e
+
+Προσθέτουμε στο τέλος του αρχείο την εξής γραμμή:
+
+> @reboot python home/pi/weatherpistation/pi-client/client.py <path to airpi.log> <rpi-id> &
+
+Στα <path to airpi.log> και <rpi-id> αλλάζουμε με τη θέση του αρχείου που αποθηκεύονται τα δεδομένα από το AirPi και με το μοναδικό αναγνωριστικό του raspberry μας, αντίστοιχα. Τέλος κλείνουμε και αποθηκεύουμε το αρχείο μας. Κάθε φορά που θα ξεκιναέι το pi μαζί με το airpi ο server μας θα πρέπει να αποθηκεύει στη βάση του τις καινούριες μετρήσεις που λαμβάνει από τους αισθητήρες του airpi.
