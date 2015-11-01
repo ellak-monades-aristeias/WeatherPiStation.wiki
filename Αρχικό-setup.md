@@ -25,7 +25,7 @@ sudo sed -i 's/#i2c-bcm2708/i2c-bcm2708/g' /etc/modprobe.d/raspi-blacklist.conf
 
 Στην συνέχεια κάνουμε επανεκκίνησει και ελέγχουμε αν αναγνωρίζεται από το hardware:
 
-udo reboot
+sudo reboot
 
 sudo i2cdetect -y 1
 
@@ -71,7 +71,7 @@ sudo reboot
 
 __________________________________________________________________________________________________________________
  
- Ή τρέχουμετο πρόγραμμα που μας δίνει ο Haydn Williams στο github
+ Ή τρέχουμε το πρόγραμμα που μας δίνει ο Haydn Williams στο github
  https://github.com/haydnw/AirPi/blob/master/install.sh
 
 ##Αυτόματη εγκατάσταση
