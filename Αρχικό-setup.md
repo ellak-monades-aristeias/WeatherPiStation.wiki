@@ -98,6 +98,6 @@ curl -s https://raw.githubusercontent.com/haydnw/AirPi/development2/install.sh |
 
 Προσθέτουμε στο τέλος του αρχείο την εξής γραμμή:
 
-> @reboot python home/pi/weatherpistation/pi-client/client.py <path to airpi.log> <rpi-id> &
+> @reboot python home/pi/weatherpistation/pi-client/client.py \<path to airpi.log\> \<rpi-id\> &
 
-Στα <path to airpi.log> και <rpi-id> αλλάζουμε με τη θέση του αρχείου που αποθηκεύονται τα δεδομένα από το AirPi και με το μοναδικό αναγνωριστικό του raspberry μας, αντίστοιχα. Τέλος κλείνουμε και αποθηκεύουμε το αρχείο μας. Κάθε φορά που θα ξεκιναέι το pi μαζί με το airpi ο server μας θα πρέπει να αποθηκεύει στη βάση του τις καινούριες μετρήσεις που λαμβάνει από τους αισθητήρες του airpi.
+Στα \<path to airpi.log\> και \<rpi-id\> αλλάζουμε με τη θέση του αρχείου που αποθηκεύονται τα δεδομένα από το AirPi και με το μοναδικό αναγνωριστικό του raspberry μας, αντίστοιχα. Τέλος κλείνουμε και αποθηκεύουμε το αρχείο μας. Κάθε φορά που θα ξεκιναέι το pi μαζί με το airpi ο server μας θα πρέπει να αποθηκεύει στη βάση του τις καινούριες μετρήσεις που λαμβάνει από τους αισθητήρες του airpi.
