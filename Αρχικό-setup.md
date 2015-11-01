@@ -88,7 +88,7 @@ curl -s https://raw.githubusercontent.com/haydnw/AirPi/development2/install.sh |
 
 ##Για να στείλουμε τα δεδομένα στο server μας
 
-Για να στείλουμε τα δεδομένα στο server μας πρέπει να ενεργοποιήσουμε το script του pi-client να τρέχει από την εκκίνηση του pi μας. Τρέχουμε τις παρακάτω εντολές (όπου weatherpistation ο κατάλογος που είναι το αρχικό directory από το github page του projet):
+Για να στείλουμε τα δεδομένα στο server μας πρέπει να ενεργοποιήσουμε το script του pi-client να τρέχει από την εκκίνηση του pi μας. Τρέχουμε τις παρακάτω εντολές (όπου weatherpistation ο κατάλογος που είναι το αρχικό directory από το github page του project):
 
 > cd ~/weatherpistation/pi-client
 
